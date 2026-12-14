@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-174256-1660-PrimorialSquareDecimalDigits",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "e11d99f4357c776b111497b88a045d360ba4dd5babd245a906c309d9246dc0b9",
+      "source": {
+        "revision": "68d4404ec93d64923155d1eeb87c0d80f95ea076",
+        "path": "README.md",
+        "sha256": "8b2c7420029a88101d6faccdf2bdb125b615b4cf4ba3b0c2731c9c52399a25da",
+        "authors": [
+          "Abhiram R Devesh"
+        ],
+        "locator": "Decimal observations, lines 9 to 11",
+        "prior_credit": "Abhiram R Devesh contributed this decimal observation to the sequence introduced by John M. Campbell."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every nonnegative index, the thousands digit of the term is even. From index three onwards, its final three digits are either 101 or 901.",
+          "title": "Final digits of one plus a squared primorial",
+          "value": "The two claims test restrictions on different positions in the decimal expansion for all indices."
+        },
+        "zh": {
+          "statement": "对每个非负下标，该项的千位数字为偶数。从下标三开始，末三位为 101 或 901。",
+          "title": "素数连乘积平方加一的末位规律",
+          "value": "两个断言分别约束末三位和千位，适用于原文指定的全部下标。"
+        }
+      }
+    }
+  }
 }
