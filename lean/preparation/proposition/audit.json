@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The initial values two, five and thirty seven have zero thousands digits. The first eligible suffix occurs at nine hundred and one.",
+      "clause": "source-claim",
+      "conclusion": "The two allowed residues are one hundred and one and nine hundred and one. The second conjunct requires even parity independently.",
+      "definitions": "The residue after division by a thousand is the suffix. The quotient modulo two gives the parity of its units digit since all higher place values are even.",
+      "dependencies": "Only finite prime products, natural division, parity and remainders are used. For the tail the primorial divided by ten is coprime to ten and its square has residue one or nine modulo twenty.",
+      "hypotheses": "The exception for three initial values is attached only to the suffix and no extra condition is imposed on the thousands digit.",
+      "nonvacuity": "At the next index the value is forty four thousand one hundred and one. Both permitted suffixes therefore occur.",
+      "quantifiers": "All indices including zero are quantified. The lower bound of three occurs inside the first conjunct alone.",
+      "scope_and_credit": "The two observations are credited to the contributor named on line nine. The claims extend over the whole sequence beyond the finite table.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "516bb53fd13e4ff6b664bca27109b108ad3fa96af9b40b579ca9363952cf9d55",
+  "repository": "lean4human/L4H-20261214-174256-1660-PrimorialSquareDecimalDigits",
+  "reviewer_operation": "site-review-O0iJt_a6kzxk65QO8ZW3XEXlLA4q4wNarub3j_WxCv8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Lines nine through eleven distinguish a tail restriction on the final digits from an unrestricted parity assertion. The two conjuncts preserve exactly this difference. Both languages state the correct starting index for the suffix and the Lean test uses Euclidean division on the positive terms.",
+  "source_digest": "8b2c7420029a88101d6faccdf2bdb125b615b4cf4ba3b0c2731c9c52399a25da",
+  "target_id": "proposition"
+}

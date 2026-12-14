@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "e11d99f4357c776b111497b88a045d360ba4dd5babd245a906c309d9246dc0b9",
-      "source": {
-        "revision": "68d4404ec93d64923155d1eeb87c0d80f95ea076",
-        "path": "README.md",
-        "sha256": "8b2c7420029a88101d6faccdf2bdb125b615b4cf4ba3b0c2731c9c52399a25da",
-        "authors": [
-          "Abhiram R Devesh"
-        ],
-        "locator": "Decimal observations, lines 9 to 11",
-        "prior_credit": "Abhiram R Devesh contributed this decimal observation to the sequence introduced by John M. Campbell."
-      },
       "reading": {
         "en": {
           "statement": "For every nonnegative index, the thousands digit of the term is even. From index three onwards, its final three digits are either 101 or 901.",
@@ -35,7 +23,43 @@
           "title": "素数连乘积平方加一的末位规律",
           "value": "两个断言分别约束末三位和千位，适用于原文指定的全部下标。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The first three terms are two, five and thirty seven with thousands digit zero. At index three the term is nine hundred and one.",
+        "correspondence": {
+          "conclusion": "For every nonnegative index, the thousands digit of the term is even. From index three onwards, its final three digits are either 101 or 901.",
+          "correspondence": "The remainder modulo one thousand records the last three digits. The parity after division by one thousand equals that of the thousands digit.",
+          "definitions": "For each nonnegative integer n, take the product of the first n primes, square it and add one. The empty product is one.",
+          "hypotheses": "For each nonnegative integer n, take the product of the first n primes, square it and add one. The empty product is one.",
+          "reviewer": "site-review-O0iJt_a6kzxk65QO8ZW3XEXlLA4q4wNarub3j_WxCv8",
+          "scope": "Decimal observations, lines 9 to 11",
+          "source_statement": "The last 3 digits of an entry is always either 101 or 901 (with the exception of the first 3 terms),\n%C A189409 (ii) the thousand's place digit is an even number."
+        },
+        "dependencies": "Mathlib natural prime enumeration and finite products.",
+        "domains": "Natural number indices with zero designating the empty product. Prime enumeration starts with two.",
+        "evidence": {
+          "audit_sha256": "3cbd5cc0968c922b47f3b1f4a46b43473ccd84e337d3d0e5098570a8a9a6c046",
+          "owner_pull_request": 1,
+          "proposal_sha256": "516bb53fd13e4ff6b664bca27109b108ad3fa96af9b40b579ca9363952cf9d55"
+        },
+        "nonvacuity": "The products exist at all natural indices. The first four values are two, five, thirty seven and nine hundred and one.",
+        "preparer": "site-publication-68d4404ec93d64923155d1eeb87c0d80f95ea076",
+        "reviewer": "site-review-O0iJt_a6kzxk65QO8ZW3XEXlLA4q4wNarub3j_WxCv8",
+        "source_sha256": "8b2c7420029a88101d6faccdf2bdb125b615b4cf4ba3b0c2731c9c52399a25da",
+        "target_digest": "e11d99f4357c776b111497b88a045d360ba4dd5babd245a906c309d9246dc0b9"
+      },
+      "source": {
+        "authors": [
+          "Abhiram R Devesh"
+        ],
+        "locator": "Decimal observations, lines 9 to 11",
+        "path": "README.md",
+        "prior_credit": "Abhiram R Devesh contributed this decimal observation to the sequence introduced by John M. Campbell.",
+        "revision": "68d4404ec93d64923155d1eeb87c0d80f95ea076",
+        "sha256": "8b2c7420029a88101d6faccdf2bdb125b615b4cf4ba3b0c2731c9c52399a25da"
+      },
+      "state": "ready",
+      "target_digest": "e11d99f4357c776b111497b88a045d360ba4dd5babd245a906c309d9246dc0b9"
     }
   }
 }
